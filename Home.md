@@ -4,15 +4,16 @@
 
 > A multilingual learning and engineering challenge collection for advanced Python practitioners.
 
-**Languages:** <a href="persian">
-فارسی </a>· English · Русский
+**Languages:** فارسی · English · Русский
 
 </div>
 ---
 <div align="right">
+
+
 ## فارسی
-<div id="persian">
 ### درباره پروژه
+
 Python Expert Challenges یک مسیر آموزشی و تمرینی ساختاریافته برای تقویت مهارت حل مسئله، طراحی نرم‌افزار و مهندسی پیشرفته با Python است. هدف پروژه گردآوری ۳۰۰ چالش در ۱۵ حوزه تخصصی است؛ از درک درونی پایتون و الگوریتم‌ها تا برنامه‌نویسی هم‌روند، سیستم‌های توزیع‌شده، امنیت، مهندسی داده و طراحی کامپایلر.
 
 این مجموعه برای تمرین‌های مقدماتی طراحی نشده است. سطح تمرین‌ها از **Advanced** آغاز می‌شود و تا **Expert، Master و Research** پیش می‌رود.
