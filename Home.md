@@ -8,7 +8,7 @@
 
 </div>
 ---
-<div align="right">
+<div align="right" style="rtl">
 
 
 ## فارسی
